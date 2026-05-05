@@ -1,0 +1,474 @@
+{
+  "1": {
+    "commonIsotopes": "H-1, H-2",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "2": {
+    "commonIsotopes": "He-4, He-3",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "3": {
+    "commonIsotopes": "Li-7, Li-6",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "4": {
+    "commonIsotopes": "Be-9",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "5": {
+    "commonIsotopes": "B-11, B-10",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "6": {
+    "commonIsotopes": "C-12, C-13",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "7": {
+    "commonIsotopes": "N-14, N-15",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "8": {
+    "commonIsotopes": "O-16, O-18, O-17",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "9": {
+    "commonIsotopes": "F-19",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "10": {
+    "commonIsotopes": "Ne-20, Ne-22, Ne-21",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "11": {
+    "commonIsotopes": "Na-23",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "12": {
+    "commonIsotopes": "Mg-24, Mg-26, Mg-25",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "13": {
+    "commonIsotopes": "Al-27",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "14": {
+    "commonIsotopes": "Si-28, Si-29, Si-30",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "15": {
+    "commonIsotopes": "P-31",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "16": {
+    "commonIsotopes": "S-32, S-34, S-33",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "17": {
+    "commonIsotopes": "Cl-35, Cl-37",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "18": {
+    "commonIsotopes": "Ar-40, Ar-36, Ar-38",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "19": {
+    "commonIsotopes": "K-39, K-41, K-40",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "20": {
+    "commonIsotopes": "Ca-40, Ca-44, Ca-42",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "21": {
+    "commonIsotopes": "Sc-45",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "22": {
+    "commonIsotopes": "Ti-48, Ti-46, Ti-47",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "23": {
+    "commonIsotopes": "V-51, V-50",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "24": {
+    "commonIsotopes": "Cr-52, Cr-53, Cr-50",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "25": {
+    "commonIsotopes": "Mn-55",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "26": {
+    "commonIsotopes": "Fe-56, Fe-54, Fe-57",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "27": {
+    "commonIsotopes": "Co-59",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "28": {
+    "commonIsotopes": "Ni-58, Ni-60, Ni-62",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "29": {
+    "commonIsotopes": "Cu-63, Cu-65",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "30": {
+    "commonIsotopes": "Zn-64, Zn-66, Zn-68",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "31": {
+    "commonIsotopes": "Ga-69, Ga-71",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "32": {
+    "commonIsotopes": "Ge-74, Ge-72, Ge-70",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "33": {
+    "commonIsotopes": "As-75",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "34": {
+    "commonIsotopes": "Se-80, Se-78, Se-76",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "35": {
+    "commonIsotopes": "Br-79, Br-81",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "36": {
+    "commonIsotopes": "Kr-84, Kr-86, Kr-82",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "37": {
+    "commonIsotopes": "Rb-85, Rb-87",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "38": {
+    "commonIsotopes": "Sr-88, Sr-86, Sr-87",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "39": {
+    "commonIsotopes": "Y-89",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "40": {
+    "commonIsotopes": "Zr-90, Zr-94, Zr-92",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "41": {
+    "commonIsotopes": "Nb-93",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "42": {
+    "commonIsotopes": "Mo-98, Mo-96, Mo-95",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "43": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "44": {
+    "commonIsotopes": "Ru-102, Ru-104, Ru-101",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "45": {
+    "commonIsotopes": "Rh-103",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "46": {
+    "commonIsotopes": "Pd-106, Pd-108, Pd-105",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "47": {
+    "commonIsotopes": "Ag-107, Ag-109",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "48": {
+    "commonIsotopes": "Cd-114, Cd-112, Cd-111",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "49": {
+    "commonIsotopes": "In-115, In-113",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "50": {
+    "commonIsotopes": "Sn-120, Sn-118, Sn-116",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "51": {
+    "commonIsotopes": "Sb-121, Sb-123",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "52": {
+    "commonIsotopes": "Te-130, Te-128, Te-126",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "53": {
+    "commonIsotopes": "I-127",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "54": {
+    "commonIsotopes": "Xe-132, Xe-129, Xe-131",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "55": {
+    "commonIsotopes": "Cs-133",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "56": {
+    "commonIsotopes": "Ba-138, Ba-137, Ba-136",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "57": {
+    "commonIsotopes": "La-139, La-138",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "58": {
+    "commonIsotopes": "Ce-140, Ce-142, Ce-138",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "59": {
+    "commonIsotopes": "Pr-141",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "60": {
+    "commonIsotopes": "Nd-142, Nd-144, Nd-146",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "61": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "62": {
+    "commonIsotopes": "Sm-152, Sm-154, Sm-147",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "63": {
+    "commonIsotopes": "Eu-153, Eu-151",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "64": {
+    "commonIsotopes": "Gd-158, Gd-160, Gd-156",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "65": {
+    "commonIsotopes": "Tb-159",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "66": {
+    "commonIsotopes": "Dy-164, Dy-162, Dy-163",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "67": {
+    "commonIsotopes": "Ho-165",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "68": {
+    "commonIsotopes": "Er-166, Er-168, Er-167",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "69": {
+    "commonIsotopes": "Tm-169",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "70": {
+    "commonIsotopes": "Yb-174, Yb-172, Yb-173",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "71": {
+    "commonIsotopes": "Lu-175, Lu-176",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "72": {
+    "commonIsotopes": "Hf-180, Hf-178, Hf-177",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "73": {
+    "commonIsotopes": "Ta-181, Ta-180",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "74": {
+    "commonIsotopes": "W-184, W-186, W-182",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "75": {
+    "commonIsotopes": "Re-187, Re-185",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "76": {
+    "commonIsotopes": "Os-192, Os-190, Os-189",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "77": {
+    "commonIsotopes": "Ir-193, Ir-191",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "78": {
+    "commonIsotopes": "Pt-195, Pt-194, Pt-196",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "79": {
+    "commonIsotopes": "Au-197",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "80": {
+    "commonIsotopes": "Hg-202, Hg-200, Hg-199",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "81": {
+    "commonIsotopes": "Tl-205, Tl-203",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "82": {
+    "commonIsotopes": "Pb-208, Pb-206, Pb-207",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "83": {
+    "commonIsotopes": "Bi-209",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "84": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "85": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "86": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "87": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "88": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "89": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "90": {
+    "commonIsotopes": "Th-232, Th-230",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "91": {
+    "commonIsotopes": "Pa-231",
+    "naturalOccurrence": "Naturally occurring"
+  },
+  "92": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "93": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "94": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "95": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "96": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "97": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "98": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "99": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "100": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "101": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "102": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "103": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "104": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "105": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "106": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "107": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "108": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "109": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "110": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "111": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "112": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "113": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "114": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "115": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "116": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "117": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  },
+  "118": {
+    "commonIsotopes": null,
+    "naturalOccurrence": "Synthetic"
+  }
+}

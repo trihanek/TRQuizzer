@@ -1,0 +1,179 @@
+:root {
+  font-family: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  color: #e2e8f0;
+  background: #0f172a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--page-bg, #0f172a);
+  color: var(--text, #e2e8f0);
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 32px 28px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--line, rgba(148, 163, 184, 0.3));
+  padding-bottom: 16px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.header p {
+  margin: 6px 0 0;
+  color: var(--muted, #94a3b8);
+}
+
+.section {
+  border: 1px solid var(--line, rgba(148, 163, 184, 0.2));
+  background: var(--panel, rgba(15, 23, 42, 0.65));
+  padding: 18px;
+  display: grid;
+  gap: 16px;
+}
+
+.controls {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.control {
+  border: 1px solid var(--line, rgba(148, 163, 184, 0.2));
+  padding: 12px;
+  background: var(--tile, rgba(30, 41, 59, 0.6));
+  display: grid;
+  gap: 6px;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.control strong {
+  font-size: 1rem;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.prompt-layout {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+}
+
+.prompt {
+  border: 1px solid var(--line, rgba(148, 163, 184, 0.3));
+  padding: 16px;
+  background: var(--tile, rgba(15, 23, 42, 0.8));
+  display: grid;
+  gap: 12px;
+}
+
+.prompt strong {
+  font-size: 1.4rem;
+}
+
+.stats {
+  border: 1px solid var(--line, rgba(148, 163, 184, 0.3));
+  padding: 16px;
+  background: var(--tile, rgba(15, 23, 42, 0.8));
+  display: grid;
+  gap: 8px;
+}
+
+.table-wrapper {
+  position: relative;
+  border: 1px solid var(--line, rgba(148, 163, 184, 0.2));
+  background: var(--panel, rgba(15, 23, 42, 0.75));
+  padding: 18px;
+  overflow: hidden;
+}
+
+.table-grid {
+  display: grid;
+  grid-template-columns: repeat(18, 1fr);
+  gap: 6px;
+}
+
+.cell {
+  padding: 10px 6px;
+  border: 1px solid var(--tile-border, rgba(148, 163, 184, 0.35));
+  background: var(--tile, rgba(30, 41, 59, 0.7));
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.cell small {
+  display: block;
+  font-size: 0.65rem;
+  color: var(--muted, #94a3b8);
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 0.8rem;
+  color: var(--muted, #94a3b8);
+}
+
+.legend span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legend i {
+  width: 14px;
+  height: 14px;
+  display: inline-block;
+  background: currentColor;
+}
+
+.info-card {
+  position: absolute;
+  right: 18px;
+  top: 18px;
+  width: 320px;
+  border: 1px solid var(--line, rgba(148, 163, 184, 0.3));
+  background: var(--panel, rgba(15, 23, 42, 0.95));
+  padding: 12px;
+  display: grid;
+  gap: 8px;
+}
+
+.info-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+}
+
+.badge {
+  padding: 2px 6px;
+  border: 1px solid var(--line, rgba(148, 163, 184, 0.4));
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.tile-a { background: var(--cat-a, #1e40af); }
+.tile-b { background: var(--cat-b, #0e7490); }
+.tile-c { background: var(--cat-c, #a16207); }
+.tile-d { background: var(--cat-d, #7c3aed); }
